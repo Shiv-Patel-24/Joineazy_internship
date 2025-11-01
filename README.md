@@ -32,7 +32,7 @@ A full-stack web application built to manage internship assignments, group colla
 ### Backend
 - Node.js
 - Express.js
-- MongoDB (Database)
+- PostgreSQL (Database)
 - JWT for authentication
 
 ## Project Structure
@@ -128,5 +128,6 @@ The application will be available at `http://localhost:3000`
 5. Open a Pull Request
 
 ## License
+
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
